@@ -1,0 +1,33 @@
+Issue Key,Summary,Issue Type,Status,Priority,Epic Link,Linked Issues
+INS-1,Policy Module,Epic,In Progress,High,,
+INS-2,Billing Module,Epic,In Progress,High,,
+INS-3,Claim Module,Epic,To Do,High,,
+INS-4,Rating Engine,Epic,Done,High,,
+INS-5,Customer Module,Epic,In Progress,Medium,,
+INS-6,Create new policy for a customer,Story,Done,High,INS-1,"is blocked by INS-23, is blocked by INS-29"
+INS-7,Renew existing policy,Story,In Progress,High,INS-1,"is blocked by INS-6, relates to INS-25"
+INS-8,Cancel policy and issue refund,Story,To Do,Medium,INS-1,"is blocked by INS-6, blocks INS-17"
+INS-9,Recalculate premium on policy change,Story,Done,High,INS-1,"implements INS-29, is blocked by INS-30"
+INS-10,Add endorsement to active policy,Story,To Do,Medium,INS-1,"is blocked by INS-9, blocks INS-15"
+INS-11,Generate policy document PDF,Story,To Do,Low,INS-1,"is blocked by INS-6, depends on INS-23"
+INS-12,Generate invoice for new policy,Story,Done,High,INS-2,is blocked by INS-6
+INS-13,Process premium payment,Story,In Progress,High,INS-2,"is blocked by INS-12, blocks INS-22"
+INS-14,Send payment reminder to customer,Story,To Do,Medium,INS-2,"is blocked by INS-16, relates to INS-24"
+INS-15,Apply midterm billing adjustment,Story,To Do,Medium,INS-2,"is blocked by INS-10, implements INS-30"
+INS-16,Handle failed payment and retry,Story,To Do,High,INS-2,"is blocked by INS-13, blocks INS-14"
+INS-17,Refund overpaid premium,Story,To Do,Low,INS-2,"is blocked by INS-8, duplicates INS-22"
+INS-18,Register new claim,Story,To Do,High,INS-3,"is blocked by INS-6, relates to INS-27"
+INS-19,Assign claim to adjuster,Story,To Do,High,INS-3,is blocked by INS-18
+INS-20,Review and validate claim documents,Story,To Do,High,INS-3,"is blocked by INS-19, relates to INS-11"
+INS-21,Approve or reject claim,Story,To Do,High,INS-3,is blocked by INS-20
+INS-22,Process claim payout,Story,To Do,High,INS-3,"is blocked by INS-21, implements INS-13"
+INS-23,Create customer profile,Story,Done,High,INS-5,
+INS-24,Update customer contact details,Story,In Progress,Low,INS-5,"is blocked by INS-23, blocks INS-14"
+INS-25,View full customer policy history,Story,To Do,Medium,INS-5,"is blocked by INS-23, relates to INS-6"
+INS-26,Merge duplicate customer records,Story,To Do,Low,INS-5,"is blocked by INS-25, conflicts with INS-23"
+INS-27,Flag customer as high risk,Story,To Do,Medium,INS-5,"is blocked by INS-18, implements INS-28"
+INS-28,Define rating factors for product,Story,Done,High,INS-4,
+INS-29,Calculate premium for a quote,Story,Done,High,INS-4,"is blocked by INS-28, blocks INS-9"
+INS-30,Apply discount rules to premium,Story,Done,Medium,INS-4,is blocked by INS-29
+INS-31,Override calculated premium manually,Story,To Do,Low,INS-4,"is blocked by INS-29, implements INS-28"
+INS-32,Audit log for all rating changes,Story,To Do,Low,INS-4,"is blocked by INS-28, supersedes INS-31"
